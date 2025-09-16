@@ -1,0 +1,32 @@
+# =========================
+# Java / Spring Boot Backend
+# =========================
+/lms-backend/target/
+/lms-backend/*.log
+/lms-backend/*.class
+/lms-backend/.idea/
+/lms-backend/.project
+/lms-backend/.classpath
+/lms-backend/.settings/
+/lms-backend/.env
+
+# =========================
+# React Frontend
+# =========================
+/lms-frontend/node_modules/
+/lms-frontend/build/
+/lms-frontend/dist/
+/lms-frontend/.env
+/lms-frontend/.idea/
+/lms-frontend/.vscode/
+/lms-frontend/.DS_Store
+
+# =========================
+# General
+# =========================
+*.log
+*.iml
+*.swp
+*.swo
+Thumbs.db
+.DS_Store
