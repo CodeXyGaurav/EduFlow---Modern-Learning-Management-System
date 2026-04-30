@@ -22,6 +22,12 @@
 /lms-frontend/.DS_Store
 
 # =========================
+# Root workspace (ESLint tooling only)
+# =========================
+/node_modules/
+/package-lock.json
+
+# =========================
 # General
 # =========================
 *.log
@@ -30,3 +36,4 @@
 *.swo
 Thumbs.db
 .DS_Store
+.env
