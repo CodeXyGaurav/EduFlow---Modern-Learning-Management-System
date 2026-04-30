@@ -1,39 +1,48 @@
-# =========================
-# Java / Spring Boot Backend
-# =========================
-/lms-backend/target/
-/lms-backend/*.log
-/lms-backend/*.class
-/lms-backend/.idea/
-/lms-backend/.project
-/lms-backend/.classpath
-/lms-backend/.settings/
-/lms-backend/.env
+# ========================
+# Backend - Java / Maven
+# ========================
+backend/target/
+backend/*.class
+backend/*.jar
+backend/*.war
+backend/.env
+backend/.idea/
+backend/.project
+backend/.classpath
+backend/.settings/
+backend/*.iml
 
-# =========================
-# React Frontend
-# =========================
-/lms-frontend/node_modules/
-/lms-frontend/build/
-/lms-frontend/dist/
-/lms-frontend/.env
-/lms-frontend/.idea/
-/lms-frontend/.vscode/
-/lms-frontend/.DS_Store
+# ========================
+# Frontend - Node / React
+# ========================
+frontend/node_modules/
+frontend/build/
+frontend/dist/
+frontend/.env
+frontend/.env.local
+frontend/.env.production
+frontend/.idea/
+frontend/.DS_Store
 
-# =========================
-# Root workspace (ESLint tooling only)
-# =========================
-/node_modules/
-/package-lock.json
+# ========================
+# Legacy nested repos (kept for reference, not tracked)
+# ========================
+lms-backend/
+lms-frontend/
 
-# =========================
+# ========================
+# Root workspace tooling
+# ========================
+node_modules/
+package-lock.json
+
+# ========================
 # General
-# =========================
+# ========================
+.env
 *.log
 *.iml
 *.swp
 *.swo
-Thumbs.db
 .DS_Store
-.env
+Thumbs.db
